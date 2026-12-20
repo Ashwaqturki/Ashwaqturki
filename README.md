@@ -31,6 +31,29 @@
 - 🛸 Learning new skills
 - 🪐 Building creative projects
 - ⭐ Exploring new possibilities
+  
+---
+
+## 🪐 MY UNIVERSE OF PROJECTS
+
+*A little collection of things I've created.*
+
+### 🌌 01. Agla-Qadam
+
+My project from my coding journey.
+
+[ ✦ Explore this project ](https://github.com/Ashwaqturki/Agla-Qadam)
+
+**Tech:** HTML · CSS · JavaScript
+
+---
+
+### 🌙 02. More projects coming soon...
+
+New ideas are being explored. Stay tuned!
+
+---
+
 
 ## ☾ A LITTLE REMINDER
 
