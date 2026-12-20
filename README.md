@@ -79,18 +79,13 @@ I enjoy discovering new technologies, experimenting with creative ideas, and dev
 <div align="center">
 
 <a href="https://github.com/ASHWAQTURKI">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ASHWAQTURKI&repo=REPOSITORY-ONE&theme=tokyonight&hide_border=true&bg_color=050816" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ASHWAQTURKI&repo=Agla-Qadam&theme=tokyonight&hide_border=true&bg_color=050816" />
 </a>
 
-<a href="https://github.com/ASHWAQTURKI">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ASHWAQTURKI&repo=REPOSITORY-TWO&theme=tokyonight&hide_border=true&bg_color=050816" />
-</a>
 
 </div>
 
-> Replace `REPOSITORY-ONE` and `REPOSITORY-TWO` with your actual public repository names.
 
----
 
 ## 🌠 CURRENT MISSIONS
 
