@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**Ashwaqturki/Ashwaqturki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:142B52,100:2865A5&height=200&section=header&text=ASHWAQTURKI&fontSize=38&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# ☾ Welcome to my universe
+
+### ✦ a little human exploring the digital galaxy ✦
+
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=18&pause=1000&color=8CCBFF&center=true&vCenter=true&width=450&lines=Dreaming+among+the+stars...;Creating+with+curiosity...;Exploring+the+digital+universe..." />
+
+🌌 Coding • Creating • Exploring
+
+</div>
+
+---
+
+## 🪐 ABOUT THIS ASTRONAUT
+
+- 👩‍🚀 Hello! Welcome to my little universe.
+- 🌙 Exploring the world of technology.
+- 💻 Learning and growing every day.
+- ✨ Turning ideas into creations.
+
+## 🚀 MY TECH CONSTELLATION
+
+`HTML` `CSS` `Python` `JavaScript` `Git`
+
+## 🌠 CURRENT MISSIONS
+
+- 🛸 Learning new skills
+- 🪐 Building creative projects
+- ⭐ Exploring new possibilities
+
+## ☾ A LITTLE REMINDER
+
+*Even the smallest star lights up the universe.*
+
+<div align="center">
+
+✦ ⋆｡°✩ 🌙 ✩°｡⋆ ✦
+
+**THANKS FOR VISITING MY UNIVERSE**
+
+</div>
+
