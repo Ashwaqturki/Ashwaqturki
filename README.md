@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:142B52,100:2865A5&height=200&section=header&text=ASHWAQTURKI&fontSize=38&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 <div align="center">
-<img src="./galaxy-banner.png" width="100%">
+<img src="./galaxy-banner.jpg" width="100%">
 </div>
 # ☾ Welcome to my universe
 
