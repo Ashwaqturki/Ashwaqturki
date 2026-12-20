@@ -52,7 +52,7 @@ I enjoy discovering new technologies, experimenting with creative ideas, and dev
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,cpp,github,vscode&theme=dark" />
 
 </div>
 
