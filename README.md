@@ -1,7 +1,8 @@
 
 <div align="center">
-<img src="./starry-night.jpg" width="100%">
-</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:142B52,100:2865A5&height=200&section=header&text=ASHWAQTURKI&fontSize=38&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+
 # ☾ Welcome to my universe
 
 ### ✦ a little human exploring the digital galaxy ✦
@@ -42,4 +43,5 @@
 **THANKS FOR VISITING MY UNIVERSE**
 
 </div>
+
 
